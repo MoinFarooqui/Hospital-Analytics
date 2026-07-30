@@ -2,7 +2,7 @@
 
 > End-to-End Healthcare Analytics Project using Python, SQL, Microsoft Excel, and Power BI to transform raw hospital data into meaningful business insights through data analysis and interactive dashboards.
 
-![Hospital Dashboard](Assets/Hospital.png)
+![Hospital Dashboard](Assets/Hospital.png?v=2)
 
 ---
 
